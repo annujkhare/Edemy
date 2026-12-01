@@ -1,5 +1,5 @@
 # Edemy – Learning Management System (Client)
-
+Current Deployed Website Link :- https://marvelous-melomakarona-287360.netlify.app
 **Phase 1: frontend only.** The app runs entirely in the browser with no server,
 no database and no third-party auth. Phase 2 will plug in the real backend.
 
