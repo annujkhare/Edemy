@@ -14,7 +14,7 @@ npm run build    # production build
 npm run lint
 ```
 
-Optional `.env`: `VITE_CURRENCY=INR` (label shown before prices).
+Optional `.env`: `VITE_CURRENCY=$` (label shown before prices).
 
 ## How the mock backend works
 
